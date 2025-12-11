@@ -1,0 +1,48 @@
+{
+  "name": "@base4u/client",
+  "version": "1.0.0",
+  "description": "React/React Native client library for Base4U - database with real-time updates",
+  "main": "src/index.js",
+  "module": "src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "prepublishOnly": "echo 'Ready to publish'",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "base4u",
+    "firebase",
+    "realtime",
+    "database",
+    "react",
+    "react-native",
+    "mongodb",
+    "websocket",
+    "socket.io",
+    "nosql",
+    "backend-as-a-service"
+  ],
+  "author": "Taruk <admin@web4u.in.ua>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/w4ugit/base4u-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/w4ugit/base4u-client/issues"
+  },
+  "homepage": "https://github.com/w4ugit/base4u-client#readme",
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "dependencies": {
+    "socket.io-client": "^4.7.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
