@@ -2,8 +2,8 @@
 
 [![npm version](https://badge.fury.io/js/@base4u%2Fclient.svg)](https://www.npmjs.com/package/@base4u/client)
 [![npm downloads](https://img.shields.io/npm/dm/@base4u/client.svg)](https://www.npmjs.com/package/@base4u/client)
-[![GitHub license](https://img.shields.io/github/license/yourusername/base4u-client.svg)](https://github.com/yourusername/base4u-client/blob/main/LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/yourusername/base4u-client.svg)](https://github.com/yourusername/base4u-client/stargazers)
+[![GitHub license](https://img.shields.io/github/license/yourusername/base4u-client.svg)](https://github.com/w4ugit/base4u-client/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/yourusername/base4u-client.svg)](https://github.com/w4ugit/base4u-client/stargazers)
 
 🚀 React/React Native клієнтська бібліотека для Base4U - сучасна база даних з real-time оновленнями.
 
