@@ -4,13 +4,9 @@
   "description": "React/React Native client library for Base4U - database with real-time updates",
   "main": "src/index.js",
   "module": "src/index.js",
-  "files": [
-    "dist",
-    "README.md",
-    "LICENSE"
-  ],
   "scripts": {
-    "build": "babel src --out-dir dist --copy-files",
+    "clean": "rm -rf dist",
+    "build": "npm run clean && babel src --out-dir dist --no-copy-ignored",
     "prepublishOnly": "npm run build",
     "test": "echo \"No tests yet\" && exit 0"
   },
@@ -31,7 +27,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/w4ugit/base4u-client.git"
+    "url": "git+https://github.com/w4ugit/base4u-client.git"
   },
   "bugs": {
     "url": "https://github.com/w4ugit/base4u-client/issues"
