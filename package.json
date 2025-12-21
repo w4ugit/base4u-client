@@ -1,16 +1,17 @@
 {
   "name": "@base4u/client",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "React/React Native client library for Base4U - database with real-time updates",
   "main": "src/index.js",
   "module": "src/index.js",
   "files": [
-    "src",
+    "dist",
     "README.md",
     "LICENSE"
   ],
   "scripts": {
-    "prepublishOnly": "echo 'Ready to publish'",
+    "build": "babel src --out-dir dist --copy-files",
+    "prepublishOnly": "npm run build",
     "test": "echo \"No tests yet\" && exit 0"
   },
   "keywords": [
@@ -44,5 +45,11 @@
   },
   "engines": {
     "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "@babel/preset-react": "^7.28.5"
   }
 }
