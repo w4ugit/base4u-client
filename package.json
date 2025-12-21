@@ -1,6 +1,6 @@
 {
   "name": "@base4u/client",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "React/React Native client library for Base4U - database with real-time updates",
   "main": "src/index.js",
   "module": "src/index.js",
