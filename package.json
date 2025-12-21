@@ -2,8 +2,13 @@
   "name": "@base4u/client",
   "version": "1.0.3",
   "description": "React/React Native client library for Base4U - database with real-time updates",
-  "main": "src/index.js",
-  "module": "src/index.js",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "clean": "rm -rf dist",
     "build": "npm run clean && babel src --out-dir dist --no-copy-ignored",
